@@ -10,7 +10,7 @@ Contact-App هو تطبيق لإدارة جهات الاتصال، يعتمد ع
 - لوحة تحكم للمستخدم.
 
 ## طريقة التشغيل
-1. انسخ المشروع: `git clone https://github.com/YourUsername/contact-app.git`
+1. انسخ المشروع: `git clone https://github.com/ahmed-on391/contact-app.git`
 2. ادخل المجلد: `cd contact-app`
 3. ثبت المتطلبات: `composer install`
 4. قم بتشغيل السيرفر: `php artisan serve`
